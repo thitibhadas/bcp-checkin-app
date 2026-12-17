@@ -36,4 +36,14 @@ void main() {
     expect(find.text('BCP Demo Log-in Page'), findsOneWidget);
     expect(find.byIcon(Icons.security), findsOneWidget);
   });
+
+  testWidgets('Tapping Admin Dashboard opens the placeholder page',
+      (WidgetTester tester) async {
+    await tester.pumpWidget(buildApp());
+
+    await tester.tap(find.text('Admin Dashboard'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Admin Dashboard ยังไม่เปิดใช้งาน'), findsOneWidget);
+  });
 }

@@ -7,6 +7,7 @@ import 'package:bcp_app/models/need_help_model.dart';
 import 'package:bcp_app/pages/00_home_page.dart';
 import 'package:bcp_app/pages/01_log_in.dart'; 
 import 'package:bcp_app/pages/02_status_page.dart';
+import 'package:bcp_app/pages/03_admin_dashboard_page.dart';
 
 void main() {
   runApp(
@@ -38,6 +39,7 @@ class MyApp extends StatelessWidget {
         '/0': (context) => const HomePage(), // Add const for better performance
         '/1': (context) => const FormPage(), // Add const
         '/2': (context) => const StatusPage(), // Add const
+        '/3': (context) => const AdminDashboardPage(),
         // Make sure you have corresponding imports for all these pages
         // If 01_log_in.dart contains a class named FormPage, that's fine.
         // Otherwise, rename '/1' route to match your login page class name, e.g., LoginPage()
