@@ -2,7 +2,7 @@
 
 แอป BCP (Business Continuity Plan) check-in ที่พัฒนาด้วย Flutter ให้พนักงานแจ้งสถานะเมื่อเกิดเหตุฉุกเฉินว่า **ปลอดภัย** หรือ **ต้องการความช่วยเหลือ**
 
-> **สถานะ: แอป demo (ต้นแบบ)** ทำเพื่อสาธิตให้องค์กร และเกี่ยวเนื่องกับวิชา IS767 Mobile Application Development ยังไม่ใช่ระบบใช้งานจริง พัฒนาโดย Thitibhada Sukitkanaporn (ทำคนเดียว)
+> **สถานะ: แอป demo (ต้นแบบ)** ทำเพื่อสาธิตให้องค์กร และต่อเนื่องกับวิชา IS767 Mobile Application Development ยังไม่ใช่ระบบใช้งานจริง
 
 *English: a Flutter demo prototype of an emergency check-in app. Staff report that they are safe or request help. It has no backend and uses sample data.*
 
